@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMARTBOY WEAR - Official Store</title>
+    <style>
+        /* 1. Reset & Global Background */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+
+        /* 2. Professional Top Navigation Header */
+        .shop-header {
+            background-color: #ffffff;
+            color: #0f172a;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            border-bottom: 1px solid #e2e8f0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        /* 3. The Responsive Product Grid */
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            padding: 40px 20px;
+        }
+
+        /* 4. Realistic Product Container Components */
+        .card {
+            background: #ffffff;
+            width: 300px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+        }
+
+        /* 5. Real Image Component Layout */
+        .image-box {
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+            background-color: #f1f5f9;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Keeps the picture sharp without squishing it */
+            display: block;
+        }
+
+        /* 6. Text and Data Containment */
+        .info {
+            padding: 20px;
+        }
+
+        .category {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #64748b;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .name {
+            font-size: 18px;
+            margin: 0 0 6px 0;
+            font-weight: 700;
+            color: #1e293b;
+        }
+
+        .price {
+            color: #2563eb; /* Premium marketplace blue */
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+
+        /* 7. Action Button Link Wrap */
+        .btn {
+            width: 100%;
+            background-color: #0f172a;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-weight: 700;
+            font-size: 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn:active {
+            background-color: #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Navigation Heading -->
+    <div class="shop-header">
+        SMARTBOY WEAR
+    </div>
+
+    <!-- Main Product Catalog Area -->
+    <div class="product-grid">
+
+        <!-- Product Block 1 -->
+        <div class="card">
+            <div class="image-box">
+                <!-- Real Web Image URL inside src parameter -->
+                <img src="111" alt="Minimalist White Tee">
+            </div>
+            <div class="info">
+                <div class="category">Essentials</div>
+                <h3 class="name">Classic Premium Tee</h3>
+                <div class="price">₦15,000</div>
+                <button class="btn" onclick="alert('Added White Tee to Cart!')">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product Block 2 -->
+        <div class="card">
+            <div class="image-box">
+                <img src="1111" alt="Urban Hoodie">
+            </div>
+            <div class="info">
+                <div class="category">Outerwear</div>
+                <h3 class="name">Streetwear Hoodie</h3>
+                <div class="price">₦35,000</div>
+                <button class="btn" onclick="alert('Added Streetwear Hoodie to Cart!')">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product Block 3 -->
+        <div class="card">
+            <div class="image-box">
+                <img src="11111" alt="Sport Sneakers">
+            </div>
+            <div class="info">
+                <div class="category">Footwear</div>
+                <h3 class="name">Retro Crimson Kicks</h3>
+                <div class="price">₦65,000</div>
+                <button class="btn" onclick="alert('Added Crimson Kicks to Cart!')">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
